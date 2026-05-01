@@ -60,7 +60,7 @@ streamlit run app.py
 ---
 
 ## 👨‍💻 Author
-**Aaditya Raj Soni**  
+**Gopi Raman Thakur**  
 *Full-Stack AI Engineer*
 
 ---
